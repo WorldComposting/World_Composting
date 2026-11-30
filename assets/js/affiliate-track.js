@@ -42,15 +42,24 @@
     return false;
   }
 
-  // Product label: nearest card/section heading, else the link text.
+  // Product label: heading that contains the link, else the nearest heading
+  // preceding it (gear cards put the <h3> product name as a sibling), else link text.
   function productLabel(a) {
     var label = '';
-    var card = a.closest('.gear-card, .unit, article, section');
-    if (card) {
-      var h = card.querySelector('h2, h3');
-      if (h) label = h.textContent;
+    var h = a.closest('h1, h2, h3, h4');
+    if (h) label = h.textContent;
+    if (!label) {
+      var n = a;
+      while (n && !label) {
+        var p = n;
+        while (p = p.previousElementSibling) {
+          if (/^H[1-4]$/.test(p.tagName)) { label = p.textContent; break; }
+          var inner = p.querySelector ? p.querySelector('h1,h2,h3,h4') : null;
+          if (inner) { label = inner.textContent; break; }
+        }
+        n = n.parentElement;
+      }
     }
-    if (!label && a.closest('h2, h3')) label = a.closest('h2, h3').textContent;
     if (!label) label = a.textContent;
     label = label.replace(/\s+/g, ' ').trim().replace(/\u2192/g, '').trim();
     return label.slice(0, 120);
