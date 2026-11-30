@@ -46,15 +46,15 @@
   // preceding it (gear cards put the <h3> product name as a sibling), else link text.
   function productLabel(a) {
     var label = '';
-    var h = a.closest('h1, h2, h3, h4');
+    var h = a.closest('h2, h3, h4'); // h1 is the page title, not a product
     if (h) label = h.textContent;
     if (!label) {
       var n = a;
       while (n && !label) {
         var p = n;
         while (p = p.previousElementSibling) {
-          if (/^H[1-4]$/.test(p.tagName)) { label = p.textContent; break; }
-          var inner = p.querySelector ? p.querySelector('h1,h2,h3,h4') : null;
+          if (/^H[2-4]$/.test(p.tagName)) { label = p.textContent; break; }
+          var inner = p.querySelector ? p.querySelector('h2,h3,h4') : null;
           if (inner) { label = inner.textContent; break; }
         }
         n = n.parentElement;
