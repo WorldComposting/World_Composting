@@ -61,6 +61,7 @@
       }
     }
     if (!label) label = a.textContent;
+    label = label.replace(/\s*[\(（]\s*affiliate link\s*[\)）]\s*/gi, ' ');
     label = label.replace(/\s+/g, ' ').trim().replace(/\u2192/g, '').trim();
     return label.slice(0, 120);
   }
