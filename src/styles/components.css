@@ -149,7 +149,7 @@ a.rec-card-wide:hover {
   transform: translateX(4px);
   color: var(--forest-3);
 }
-.hub-link-list .arrow { margin-left: auto; color: var(--clay); }
+.hub-link-list .arrow { margin-left: auto; color: var(--clay-2); }
 
 /* ---------- Quick reference box ---------- */
 .quick-ref-list {
@@ -899,7 +899,7 @@ details[open] > .phase-body {
 }
 .sitemap-list a:hover {
   color: var(--clay-2);
-  border-bottom-color: var(--gold);
+  border-bottom-color: var(--clay-2);
 }
 
 /* ---------- Materials ---------- */
@@ -1162,7 +1162,7 @@ a.related-card-wide:hover {
 }
 
 /* product-name affiliate links on best-electric-composters.html */
-.unit-link { color: inherit; text-decoration: underline; text-decoration-color: var(--gold); text-decoration-thickness: .13em; text-underline-offset: 5px; }
-.unit-link:hover, .unit-link:focus-visible { color: var(--leaf); text-decoration-color: var(--leaf); }
-.unit-link .go-arrow { text-decoration: none; color: var(--gold); font-weight: 600; }
-.unit-link:hover .go-arrow, .unit-link:focus-visible .go-arrow { color: var(--leaf); }
+.unit-link { color: inherit; text-decoration: underline; text-decoration-color: var(--clay-2); text-decoration-thickness: .13em; text-underline-offset: 5px; }
+.unit-link:hover, .unit-link:focus-visible { color: var(--forest-2); text-decoration-color: var(--forest-2); }
+.unit-link .go-arrow { text-decoration: none; color: var(--clay-2); font-weight: 600; }
+.unit-link:hover .go-arrow, .unit-link:focus-visible .go-arrow { color: var(--forest-2); }

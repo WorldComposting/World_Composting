@@ -424,7 +424,7 @@
   font-weight: 600;
   font-family: var(--font-display);
 }
-.credit-lic a { color: var(--leaf); }
+.credit-lic a { color: var(--clay-2); }
 /* Footer credits link */
 .footer-credits { margin-top: .6rem; font-size: .8rem; }
 .footer-credits a { color: var(--gold); text-decoration: none; }
