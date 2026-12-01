@@ -397,5 +397,521 @@
         "webp": 8
       }
     }
+  },
+  "src/assets/images/compost-pile.jpg": {
+    "w": 1920,
+    "h": 1440,
+    "variants": {
+      "480": {
+        "avif": 26,
+        "webp": 58
+      },
+      "640": {
+        "avif": 48,
+        "webp": 102
+      },
+      "830": {
+        "avif": 79,
+        "webp": 167
+      },
+      "1240": {
+        "avif": 162,
+        "webp": 348
+      },
+      "1660": {
+        "avif": 260,
+        "webp": 571
+      }
+    }
+  },
+  "src/assets/images/four-bins.jpg": {
+    "w": 1920,
+    "h": 1440,
+    "variants": {
+      "480": {
+        "avif": 27,
+        "webp": 61
+      },
+      "640": {
+        "avif": 52,
+        "webp": 112
+      },
+      "830": {
+        "avif": 92,
+        "webp": 199
+      },
+      "1240": {
+        "avif": 219,
+        "webp": 464
+      },
+      "1660": {
+        "avif": 392,
+        "webp": 829
+      }
+    }
+  },
+  "src/assets/images/sphagnum.jpg": {
+    "w": 1920,
+    "h": 1280,
+    "variants": {
+      "480": {
+        "avif": 21,
+        "webp": 52
+      },
+      "640": {
+        "avif": 37,
+        "webp": 89
+      },
+      "830": {
+        "avif": 62,
+        "webp": 141
+      },
+      "1240": {
+        "avif": 131,
+        "webp": 290
+      },
+      "1660": {
+        "avif": 220,
+        "webp": 471
+      }
+    }
+  },
+  "src/assets/images/manure-decomposing.jpg": {
+    "w": 900,
+    "h": 576,
+    "variants": {
+      "480": {
+        "avif": 23,
+        "webp": 51
+      },
+      "640": {
+        "avif": 39,
+        "webp": 87
+      },
+      "830": {
+        "avif": 59,
+        "webp": 133
+      }
+    }
+  },
+  "src/assets/images/pile-temperature.jpg": {
+    "w": 1920,
+    "h": 1440,
+    "variants": {
+      "480": {
+        "avif": 21,
+        "webp": 47
+      },
+      "640": {
+        "avif": 38,
+        "webp": 85
+      },
+      "830": {
+        "avif": 65,
+        "webp": 143
+      },
+      "1240": {
+        "avif": 146,
+        "webp": 316
+      },
+      "1660": {
+        "avif": 253,
+        "webp": 550
+      }
+    }
+  },
+  "src/assets/images/bin-wood.jpg": {
+    "w": 1024,
+    "h": 768,
+    "variants": {
+      "480": {
+        "avif": 22,
+        "webp": 44
+      },
+      "640": {
+        "avif": 36,
+        "webp": 72
+      },
+      "830": {
+        "avif": 55,
+        "webp": 109
+      }
+    }
+  },
+  "src/assets/images/buried-bucket.jpg": {
+    "w": 1920,
+    "h": 1280,
+    "variants": {
+      "480": {
+        "avif": 14,
+        "webp": 29
+      },
+      "640": {
+        "avif": 24,
+        "webp": 48
+      },
+      "830": {
+        "avif": 35,
+        "webp": 71
+      },
+      "1240": {
+        "avif": 65,
+        "webp": 133
+      },
+      "1660": {
+        "avif": 103,
+        "webp": 217
+      }
+    }
+  },
+  "src/assets/images/eisenia-foetida.jpg": {
+    "w": 1920,
+    "h": 1440,
+    "variants": {
+      "480": {
+        "avif": 15,
+        "webp": 35
+      },
+      "640": {
+        "avif": 24,
+        "webp": 52
+      },
+      "830": {
+        "avif": 35,
+        "webp": 75
+      },
+      "1240": {
+        "avif": 65,
+        "webp": 133
+      },
+      "1660": {
+        "avif": 102,
+        "webp": 197
+      }
+    }
+  },
+  "src/assets/images/african-nightcrawler.jpg": {
+    "w": 1920,
+    "h": 1281,
+    "variants": {
+      "480": {
+        "avif": 18,
+        "webp": 44
+      },
+      "640": {
+        "avif": 32,
+        "webp": 74
+      },
+      "830": {
+        "avif": 51,
+        "webp": 119
+      },
+      "1240": {
+        "avif": 105,
+        "webp": 237
+      },
+      "1660": {
+        "avif": 174,
+        "webp": 389
+      }
+    }
+  },
+  "src/assets/images/european-nightcrawler.jpg": {
+    "w": 1920,
+    "h": 1435,
+    "variants": {
+      "480": {
+        "avif": 23,
+        "webp": 52
+      },
+      "640": {
+        "avif": 42,
+        "webp": 96
+      },
+      "830": {
+        "avif": 73,
+        "webp": 165
+      },
+      "1240": {
+        "avif": 160,
+        "webp": 365
+      },
+      "1660": {
+        "avif": 269,
+        "webp": 619
+      }
+    }
+  },
+  "src/assets/images/bsf-adult.jpg": {
+    "w": 1920,
+    "h": 1282,
+    "variants": {
+      "480": {
+        "avif": 11,
+        "webp": 20
+      },
+      "640": {
+        "avif": 17,
+        "webp": 32
+      },
+      "830": {
+        "avif": 27,
+        "webp": 51
+      },
+      "1240": {
+        "avif": 54,
+        "webp": 103
+      },
+      "1660": {
+        "avif": 91,
+        "webp": 165
+      }
+    }
+  },
+  "src/assets/images/kiln-biochar.jpg": {
+    "w": 1920,
+    "h": 1280,
+    "variants": {
+      "480": {
+        "avif": 17,
+        "webp": 38
+      },
+      "640": {
+        "avif": 33,
+        "webp": 71
+      },
+      "830": {
+        "avif": 57,
+        "webp": 121
+      },
+      "1240": {
+        "avif": 128,
+        "webp": 272
+      },
+      "1660": {
+        "avif": 224,
+        "webp": 466
+      }
+    }
+  },
+  "src/assets/images/castings-pile.jpg": {
+    "w": 1920,
+    "h": 2560,
+    "variants": {
+      "480": {
+        "avif": 24,
+        "webp": 54
+      },
+      "640": {
+        "avif": 38,
+        "webp": 88
+      },
+      "830": {
+        "avif": 60,
+        "webp": 137
+      },
+      "1240": {
+        "avif": 109,
+        "webp": 249
+      },
+      "1660": {
+        "avif": 165,
+        "webp": 361
+      }
+    }
+  },
+  "src/assets/images/bokashi-diy.jpg": {
+    "w": 1920,
+    "h": 2560,
+    "variants": {
+      "480": {
+        "avif": 14,
+        "webp": 31
+      },
+      "640": {
+        "avif": 24,
+        "webp": 52
+      },
+      "830": {
+        "avif": 40,
+        "webp": 86
+      },
+      "1240": {
+        "avif": 87,
+        "webp": 185
+      },
+      "1660": {
+        "avif": 152,
+        "webp": 322
+      }
+    }
+  },
+  "src/assets/images/bokashi-bran.jpg": {
+    "w": 1920,
+    "h": 1440,
+    "variants": {
+      "480": {
+        "avif": 18,
+        "webp": 42
+      },
+      "640": {
+        "avif": 36,
+        "webp": 83
+      },
+      "830": {
+        "avif": 64,
+        "webp": 147
+      },
+      "1240": {
+        "avif": 152,
+        "webp": 351
+      },
+      "1660": {
+        "avif": 268,
+        "webp": 615
+      }
+    }
+  },
+  "src/assets/images/thermometer.jpg": {
+    "w": 1920,
+    "h": 3413,
+    "variants": {
+      "480": {
+        "avif": 9,
+        "webp": 18
+      },
+      "640": {
+        "avif": 14,
+        "webp": 26
+      },
+      "830": {
+        "avif": 19,
+        "webp": 36
+      },
+      "1240": {
+        "avif": 34,
+        "webp": 64
+      },
+      "1660": {
+        "avif": 52,
+        "webp": 93
+      }
+    }
+  },
+  "src/assets/images/compost-finished.jpg": {
+    "w": 1920,
+    "h": 1440,
+    "variants": {
+      "480": {
+        "avif": 24,
+        "webp": 55
+      },
+      "640": {
+        "avif": 44,
+        "webp": 97
+      },
+      "830": {
+        "avif": 73,
+        "webp": 161
+      },
+      "1240": {
+        "avif": 155,
+        "webp": 341
+      },
+      "1660": {
+        "avif": 259,
+        "webp": 568
+      }
+    }
+  },
+  "src/assets/images/fruit-fly.jpg": {
+    "w": 546,
+    "h": 424,
+    "variants": {
+      "480": {
+        "avif": 9,
+        "webp": 13
+      }
+    }
+  },
+  "src/assets/images/diatomaceous.jpg": {
+    "w": 1920,
+    "h": 1165,
+    "variants": {
+      "480": {
+        "avif": 21,
+        "webp": 43
+      },
+      "640": {
+        "avif": 37,
+        "webp": 73
+      },
+      "830": {
+        "avif": 60,
+        "webp": 116
+      },
+      "1240": {
+        "avif": 120,
+        "webp": 233
+      },
+      "1660": {
+        "avif": 190,
+        "webp": 379
+      }
+    }
+  },
+  "src/assets/images/coir-brick.jpg": {
+    "w": 640,
+    "h": 471,
+    "variants": {
+      "480": {
+        "avif": 9,
+        "webp": 15
+      },
+      "640": {
+        "avif": 16,
+        "webp": 27
+      }
+    }
+  },
+  "src/assets/images/showerhead.jpg": {
+    "w": 640,
+    "h": 480,
+    "variants": {
+      "480": {
+        "avif": 4,
+        "webp": 5
+      },
+      "640": {
+        "avif": 6,
+        "webp": 9
+      }
+    }
+  },
+  "src/assets/images/biochar-pile.jpg": {
+    "w": 1920,
+    "h": 1280,
+    "variants": {
+      "480": {
+        "avif": 14,
+        "webp": 30
+      },
+      "640": {
+        "avif": 22,
+        "webp": 49
+      },
+      "830": {
+        "avif": 34,
+        "webp": 77
+      },
+      "1240": {
+        "avif": 68,
+        "webp": 182
+      },
+      "1660": {
+        "avif": 127,
+        "webp": 363
+      }
+    }
   }
 }
