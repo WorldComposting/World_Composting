@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="900" height="560" fill="#faf7f0"/>
+  <text x="450" y="40" text-anchor="middle" font-size="26" fill="#2f5d3a" font-weight="bold">Where Water Goes in a Stacked-Tray Worm Bin</text>
+  <text x="450" y="64" text-anchor="middle" font-size="14" fill="#5a5a52">Every drop from the top trays ends up in the base. Balance stops it before it pools.</text>
+
+  <!-- dry brown layer -->
+  <rect x="250" y="95" width="300" height="26" rx="4" fill="#c9973f"/>
+  <text x="400" y="113" text-anchor="middle" font-size="12" fill="#fff" font-weight="bold">DRY BROWNS added at every feed (stops water entering)</text>
+
+  <!-- trays -->
+  <g>
+    <rect x="250" y="125" width="300" height="70" rx="6" fill="#fff" stroke="#2f5d3a" stroke-width="2"/>
+    <text x="270" y="150" font-size="13" fill="#2f5d3a" font-weight="bold">TRAY 3 (active feeding)</text>
+    <text x="270" y="170" font-size="12" fill="#5a5a52">Scrubs start ~80% water here</text>
+
+    <rect x="250" y="200" width="300" height="70" rx="6" fill="#fff" stroke="#2f5d3a" stroke-width="2"/>
+    <text x="270" y="225" font-size="13" fill="#2f5d3a" font-weight="bold">TRAY 2 (breaking down)</text>
+    <text x="270" y="245" font-size="12" fill="#5a5a52">Worms + microbes squeeze water out</text>
+
+    <rect x="250" y="275" width="300" height="70" rx="6" fill="#fff" stroke="#2f5d3a" stroke-width="2"/>
+    <text x="270" y="300" font-size="13" fill="#2f5d3a" font-weight="bold">TRAY 1 (finished castings)</text>
+    <text x="270" y="320" font-size="12" fill="#5a5a52">Castings hold water like a sponge</text>
+
+    <!-- base tray -->
+    <rect x="250" y="350" width="300" height="60" rx="6" fill="#e8e2d2" stroke="#a85a1f" stroke-width="2"/>
+    <path d="M250 386 L550 386 L550 410 L250 410 Z" fill="#8fb8d4"/>
+    <text x="400" y="378" text-anchor="middle" font-size="12" fill="#5a5a52" font-weight="bold">COLLECTION TRAY - leachate lands here (often anaerobic)</text>
+
+    <!-- spigot -->
+    <rect x="550" y="382" width="34" height="14" fill="#a85a1f"/>
+    <circle cx="567" cy="375" r="6" fill="#a85a1f"/>
+    <text x="600" y="392" font-size="12" fill="#a85a1f" font-weight="bold">spigot</text>
+
+    <!-- bricks -->
+    <rect x="260" y="416" width="60" height="22" fill="#b0735a"/>
+    <rect x="480" y="416" width="60" height="22" fill="#b0735a"/>
+    <text x="400" y="433" text-anchor="middle" font-size="12" fill="#5a5a52">bricks elevate bin so jug fits under spigot</text>
+  </g>
+
+  <!-- arrows -->
+  <g stroke="#8fb8d4" stroke-width="5" fill="none" marker-end="url(#a)">
+    <defs><marker id="a" markerWidth="8" markerHeight="8" refX="4" refY="6" orient="auto"><path d="M0 0 L4 8 L8 0 Z" fill="#8fb8d4"/></marker></defs>
+    <path d="M400 121 L400 130"/>
+    <path d="M400 195 L400 204"/>
+    <path d="M400 270 L400 279"/>
+    <path d="M400 345 L400 354"/>
+  </g>
+
+  <!-- right notes -->
+  <g font-size="13" fill="#3d3d36">
+    <text x="640" y="140" font-weight="bold" fill="#2f5d3a">If liquid pools:</text>
+    <text x="640" y="162">Drain before it reaches tray floor</text>
+    <text x="640" y="182">Add dry browns at every feed</text>
+    <text x="640" y="202">Cut melon/coffee-heavy weeks,</text>
+    <text x="640" y="219">or freeze and drain scraps first</text>
+    <text x="640" y="252" font-weight="bold" fill="#a85a1f">Healthy bins barely drain.</text>
+    <text x="640" y="272">Heavy leachate = out of balance.</text>
+  </g>
+
+  <text x="450" y="490" text-anchor="middle" font-size="13" fill="#5a5a52">Fabric bins (Urban Worm Bag style) skip the base tray: breathable walls let excess water leave around the whole bin instead.</text>
+  <text x="450" y="528" text-anchor="middle" font-size="12" fill="#8a8a80">WorldComposting.com | Practices per OSU BAE-1742, Oklahoma State, Urban Worm Company</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="900" height="560" fill="#faf7f0"/>
+  <text x="450" y="42" text-anchor="middle" font-size="26" fill="#2f5d3a" font-weight="bold">Worm Bin Temperature vs Activity</text>
+  <text x="450" y="66" text-anchor="middle" font-size="14" fill="#5a5a52">Bedding temperature decides everything a red wiggler does in winter</text>
+
+  <!-- scale -->
+  <g font-size="13" fill="#5a5a52">
+    <text x="150" y="100" text-anchor="middle">59-77°F</text>
+    <text x="450" y="100" text-anchor="middle">50-59°F</text>
+    <text x="750" y="100" text-anchor="middle">32-50°F</text>
+  </g>
+
+  <!-- bands -->
+  <rect x="60" y="115" width="230" height="120" rx="10" fill="#3e7a4e"/>
+  <rect x="335" y="115" width="230" height="120" rx="10" fill="#c9973f"/>
+  <rect x="610" y="115" width="230" height="120" rx="10" fill="#a85a1f"/>
+  <rect x="60" y="260" width="800" height="80" rx="10" fill="#8c2f2f"/>
+
+  <g font-size="17" fill="#ffffff" font-weight="bold">
+    <text x="175" y="150" text-anchor="middle">NORMAL</text>
+    <text x="450" y="150" text-anchor="middle">SLOWING</text>
+    <text x="725" y="150" text-anchor="middle">DORMANT</text>
+    <text x="450" y="295" text-anchor="middle">BELOW 32°F (FREEZING) = MORTAL DANGER</text>
+  </g>
+  <g font-size="13" fill="#ffffff">
+    <text x="175" y="180" text-anchor="middle">Feeding and breeding</text>
+    <text x="175" y="200" text-anchor="middle">Carry on as usual</text>
+    <text x="450" y="180" text-anchor="middle">Eating much less</text>
+    <text x="450" y="200" text-anchor="middle">Cut feeding, add insulation</text>
+    <text x="725" y="180" text-anchor="middle">Barely eating</text>
+    <text x="725" y="200" text-anchor="middle">Insulate hard, feed almost nothing</text>
+    <text x="450" y="318" text-anchor="middle">Worms die if the core freezes. Move or protect the bin now.</text>
+  </g>
+
+  <!-- goal line -->
+  <g>
+    <line x1="60" y1="370" x2="840" y2="370" stroke="#2f5d3a" stroke-width="2" stroke-dasharray="6 4"/>
+    <text x="450" y="398" text-anchor="middle" font-size="16" fill="#2f5d3a" font-weight="bold">The winter goal: keep bedding above freezing to keep them alive, above 50°F to keep them working</text>
+  </g>
+
+  <!-- footer note -->
+  <text x="450" y="445" text-anchor="middle" font-size="13" fill="#5a5a52">Red wigglers are cold-blooded: their body temperature IS the bedding temperature.</text>
+  <text x="450" y="466" text-anchor="middle" font-size="13" fill="#5a5a52">Gradual cooling lets worms acclimatize. A sudden hard freeze is what kills, not a slow winter.</text>
+  <text x="450" y="510" text-anchor="middle" font-size="12" fill="#8a8a80">WorldComposting.com | Ranges per Oregon State, Michigan State, Oklahoma State and NC State extension</text>
+</svg>

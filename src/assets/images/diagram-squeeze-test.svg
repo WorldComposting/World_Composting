@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" font-family="Segoe UI, Arial, sans-serif" role="img" aria-label="The worm bin squeeze test: too dry, right, too wet">
+  <rect width="900" height="500" fill="#faf7f0"/>
+  <text x="450" y="42" text-anchor="middle" font-size="26" fill="#2f5d3a" font-weight="bold">The Squeeze Test: Grab Bedding, Squeeze, Open Your Hand</text>
+  <text x="450" y="66" text-anchor="middle" font-size="14" fill="#5a5a52">Reach a few inches below the surface, not just the top layer</text>
+
+  <!-- too dry -->
+  <g>
+    <rect x="40" y="110" width="253" height="300" rx="14" fill="#ffffff" stroke="#d8cfbd" stroke-width="2"/>
+    <text x="166" y="146" text-anchor="middle" font-size="20" fill="#8a5a1f" font-weight="bold">TOO DRY</text>
+    <circle cx="166" cy="215" r="52" fill="#c9a36a"/>
+    <path d="M120 250 q20 18 46 6 q26 -12 46 4" fill="none" stroke="#a8814a" stroke-width="3"/>
+    <text x="166" y="300" text-anchor="middle" font-size="15" fill="#3c3c36">Zero drops</text>
+    <text x="166" y="326" text-anchor="middle" font-size="14" fill="#5a5a52">Crumbles apart the</text>
+    <text x="166" y="346" text-anchor="middle" font-size="14" fill="#5a5a52">instant you open up</text>
+    <text x="166" y="382" text-anchor="middle" font-size="15" fill="#8a5a1f" font-weight="bold">Mist, add damp bedding</text>
+  </g>
+
+  <!-- right -->
+  <g>
+    <rect x="323" y="110" width="253" height="300" rx="14" fill="#ffffff" stroke="#4c7a3f" stroke-width="3"/>
+    <text x="449" y="146" text-anchor="middle" font-size="20" fill="#2f5d3a" font-weight="bold">RIGHT</text>
+    <circle cx="449" cy="215" r="52" fill="#8b6b45"/>
+    <circle cx="430" cy="280" r="5" fill="#4c7a3f"/>
+    <circle cx="452" cy="288" r="5" fill="#4c7a3f"/>
+    <circle cx="470" cy="278" r="5" fill="#4c7a3f"/>
+    <text x="449" y="300" text-anchor="middle" font-size="15" fill="#3c3c36">One to three drops</text>
+    <text x="449" y="326" text-anchor="middle" font-size="14" fill="#5a5a52">Wrung-out sponge feel,</text>
+    <text x="449" y="346" text-anchor="middle" font-size="14" fill="#5a5a52">holds together, dark</text>
+    <text x="449" y="382" text-anchor="middle" font-size="15" fill="#2f5d3a" font-weight="bold">Leave it alone</text>
+  </g>
+
+  <!-- too wet -->
+  <g>
+    <rect x="606" y="110" width="253" height="300" rx="14" fill="#ffffff" stroke="#d8cfbd" stroke-width="2"/>
+    <text x="732" y="146" text-anchor="middle" font-size="20" fill="#8a2f2f" font-weight="bold">TOO WET</text>
+    <circle cx="732" cy="215" r="52" fill="#5c4632"/>
+    <path d="M700 272 v26 M732 272 v34 M764 272 v22" fill="none" stroke="#2f5d8a" stroke-width="4" stroke-linecap="round"/>
+    <text x="732" y="300" text-anchor="middle" font-size="15" fill="#3c3c36">A stream</text>
+    <text x="732" y="326" text-anchor="middle" font-size="14" fill="#5a5a52">Matted clumps, sour</text>
+    <text x="732" y="346" text-anchor="middle" font-size="14" fill="#5a5a52">smell, worms on walls</text>
+    <text x="732" y="382" text-anchor="middle" font-size="15" fill="#8a2f2f" font-weight="bold">Dry cardboard, pause feeding</text>
+  </g>
+
+  <text x="450" y="452" text-anchor="middle" font-size="14" fill="#5a5a52">Rough moisture band that matches this test: 65 to 85 percent, with 70 to 80 percent the target</text>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="900" height="460" fill="#faf7f0"/>
+  <text x="450" y="40" text-anchor="middle" font-size="26" fill="#2f5d3a" font-weight="bold">Insulating An Outdoor Worm Bin For Winter</text>
+  <text x="450" y="64" text-anchor="middle" font-size="14" fill="#5a5a52">You are building a thermos around the bin, but the worms still need air</text>
+
+  <!-- ground -->
+  <line x1="40" y1="380" x2="860" y2="380" stroke="#8a8a80" stroke-width="2"/>
+  <text x="80" y="400" font-size="12" fill="#5a5a52">frozen ground</text>
+
+  <!-- bin -->
+  <rect x="360" y="180" width="180" height="200" rx="8" fill="#6b4f35"/>
+  <rect x="352" y="168" width="196" height="20" rx="4" fill="#57402c"/>
+  <text x="450" y="290" text-anchor="middle" font-size="14" fill="#fff" font-weight="bold">WORM BIN</text>
+
+  <!-- vents -->
+  <g fill="#faf7f0" stroke="#57402c" stroke-width="2">
+    <circle cx="380" cy="200" r="6"/>
+    <circle cx="450" cy="196" r="6"/>
+    <circle cx="520" cy="200" r="6"/>
+  </g>
+  <text x="450" y="232" text-anchor="middle" font-size="12" fill="#ffd9a0">air holes stay OPEN</text>
+
+  <!-- straw bales left/right/back -->
+  <g>
+    <rect x="290" y="230" width="60" height="70" rx="6" fill="#d9b956" stroke="#b09236" stroke-width="2"/>
+    <rect x="290" y="305" width="60" height="70" rx="6" fill="#d9b956" stroke="#b09236" stroke-width="2"/>
+    <rect x="550" y="230" width="60" height="70" rx="6" fill="#d9b956" stroke="#b09236" stroke-width="2"/>
+    <rect x="550" y="305" width="60" height="70" rx="6" fill="#d9b956" stroke="#b09236" stroke-width="2"/>
+    <rect x="360" y="345" width="180" height="30" rx="4" fill="#d9b956" stroke="#b09236" stroke-width="2"/>
+    <text x="320" y="275" text-anchor="middle" font-size="11" fill="#5c4a17">straw</text>
+    <text x="320" y="292" text-anchor="middle" font-size="11" fill="#5c4a17">bale</text>
+  </g>
+
+  <!-- blanket wrap -->
+  <path d="M282 222 Q450 140 618 222" fill="none" stroke="#8c2f2f" stroke-width="10" stroke-linecap="round"/>
+  <text x="450" y="148" text-anchor="middle" font-size="12" fill="#8c2f2f" font-weight="bold">moving blanket or tarp over top (weighted)</text>
+
+  <!-- foam board note -->
+  <rect x="620" y="250" width="14" height="120" fill="#7fb3d5"/>
+  <text x="650" y="290" font-size="12" fill="#33617c">rigid foam</text>
+  <text x="650" y="306" font-size="12" fill="#33617c">board against</text>
+  <text x="650" y="322" font-size="12" fill="#33617c">any side</text>
+
+  <!-- labels -->
+  <g font-size="13" fill="#3d3d36">
+    <line x1="580" y1="196" x2="640" y2="180" stroke="#8a8a80" stroke-width="1.5"/>
+    <text x="644" y="176">Never seal the lid side tight:</text>
+    <text x="644" y="192">worms suffocate without air gaps</text>
+
+    <line x1="320" y1="340" x2="200" y2="360" stroke="#8a8a80" stroke-width="1.5"/>
+    <text x="40" y="352">Burying the bottom half in</text>
+    <text x="40" y="368">soil + leaf mulch adds thermal</text>
+    <text x="40" y="384">mass (biggest swing reduction)</text>
+  </g>
+
+  <text x="450" y="428" text-anchor="middle" font-size="13" fill="#5a5a52">Bin on pallet/brick, not directly on concrete. Bigger bins hold their own heat. Smaller bins need more wrap.</text>
+  <text x="450" y="448" text-anchor="middle" font-size="12" fill="#8a8a80">WorldComposting.com | Methods per NC State, Illinois State, Oregon State extension</text>
+</svg>
