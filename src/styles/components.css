@@ -1166,3 +1166,11 @@ a.related-card-wide:hover {
 .unit-link:hover, .unit-link:focus-visible { color: var(--forest-2); text-decoration-color: var(--forest-2); }
 .unit-link .go-arrow { text-decoration: none; color: var(--clay-2); font-weight: 600; }
 .unit-link:hover .go-arrow, .unit-link:focus-visible .go-arrow { color: var(--forest-2); }
+
+/* Breadcrumb bar (Home > Hub > Page), inserted below the top nav */
+.wc-breadcrumb { font-size: .82rem; margin: 0 0 1rem; color: var(--text-muted); }
+.wc-breadcrumb ol { list-style: none; display: flex; flex-wrap: wrap; align-items: center; gap: .35rem; margin: 0; padding: 0; }
+.wc-breadcrumb li + li::before { content: "\203A"; margin-right: .35rem; color: var(--ink-3); }
+.wc-breadcrumb a { color: var(--text-muted); text-decoration: none; }
+.wc-breadcrumb a:hover, .wc-breadcrumb a:focus-visible { color: var(--forest-2); text-decoration: underline; }
+.wc-breadcrumb [aria-current="page"] { color: var(--text-dark); font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 46ch; }
